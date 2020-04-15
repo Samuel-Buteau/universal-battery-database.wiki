@@ -1,0 +1,1 @@
+The universal approximation theorem states that any continuous function in a compact subset of R^n can be approximated to an arbitrary accuracy by a feedforward neural network.
