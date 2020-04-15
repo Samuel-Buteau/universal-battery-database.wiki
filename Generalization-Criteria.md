@@ -11,6 +11,7 @@ For example, given two different cells, A and B, with different chemistries and 
 ### 3. Cycling Extrapolation.
 
 The model should extrapolate to longer cycling terms and different cycling conditions.
+
 ### 4. Chemistry Extrapolation.
 
 The model should extrapolate to new cells with similar or different chemistries.
