@@ -1,4 +1,4 @@
-Run the following commands to install and activate a new Python virtual environment call `env`, in Command Prompt (Windows) or Terminal (macOS/Linux).
+Run the following commands to install and activate a new Python virtual environment call `env`, open Command Prompt (Windows) or Terminal (macOS/Linux) and enter the following.
 
 cmd:
 ```cmd
