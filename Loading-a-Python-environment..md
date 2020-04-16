@@ -10,8 +10,9 @@ Bash (macOS/Linux):
 $ source env/bin/activate
 ```
 
-**If you do not remember the name of your virtual environment**, you can list existing environments with:
+**If you do not remember the name of your virtual environment**, you can list existing environments.
 
+cmd:
 ```cmd
 >workon
 ```
