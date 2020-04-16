@@ -1,9 +1,11 @@
+Run the following to load a virtual environment called `env`.
+
 cmd (Windows):
 ```cmd
 >workon env
 ```
 
-Bash (macOS and Linux):
+Bash (macOS/Linux):
 ```bash
 $ source env/bin/activate
 ```
