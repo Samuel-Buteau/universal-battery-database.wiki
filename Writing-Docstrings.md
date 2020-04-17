@@ -1,4 +1,4 @@
-Generally, we shall follow [Google's Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md). This applies for Docstrings. A simple template is given as follows.
+Generally, we follow [Google's Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md). This applies for Docstrings. A simple template is given as follows.
 
 ```python
 """ Description for the class/method/function
