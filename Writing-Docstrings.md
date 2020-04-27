@@ -3,12 +3,16 @@ Generally, we follow [Google's Python Style Guide](https://github.com/google/sty
 ```python
 """ Description for the class/method/function
 
+Attributes:
+    attribute1 (type): Description for attribute1.
+    attribute1 (type): Description for attribute1.
+
 Args:
-    arg1 (type): Description for arg1
-    arg2 (type): Description for arg2
+    arg1 (type): Description for arg1.
+    arg2 (type): Description for arg2.
 
 Returns:
-    type: Description for return value
+    type: Description for return value.
 
 Raises:
     ErrorName: Description of error.
