@@ -1,6 +1,6 @@
 # Table of contents
 
-- [`all_data`](#-all-data-)
+- [`all_data`](#all-data)
 - [`Key.MAIN`](#-keymain-)
 - [`dataset`](#-dataset-)
 - [`cyc_grp_dict`](#-cyc-grp-dict-)
