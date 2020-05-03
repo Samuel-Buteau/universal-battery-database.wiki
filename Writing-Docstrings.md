@@ -3,6 +3,17 @@ Generally, we follow [Google's Python Style Guide](https://github.com/google/sty
 ```python
 """ Description for the class/method/function
 
+Description can extend over multiple lines.
+Sections are created with a section header and a colon followed
+by a block of indented text.
+
+Example:
+    Given examples using ``Example`` or ``Examples`` sections.
+    Sections support any reStructuredText formatting, including
+    literal blocks::
+
+        $ python example_google.py
+
 Attributes:
     attribute1 (type): Description for attribute1.
     attribute1 (type): Description for attribute1.
@@ -16,5 +27,8 @@ Returns:
 
 Raises:
     ErrorName: Description of error.
+
+Todo:
+    For module TODOs.
 """
 ```
