@@ -7,6 +7,7 @@
 - [`fit_args`](#-fit-args-)
 
 <a name="all-data"/>
+
 ## `all_data`
 **Dictionary key**: `Key.ALL_DATA`
 
