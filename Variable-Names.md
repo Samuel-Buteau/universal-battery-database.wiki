@@ -6,6 +6,7 @@ Variable name | Meaning
 ------------- |-------------
 `add` | additive
 `cap` | capacity
+`coeff` | coefficient
 `dchg` | discharge
 `der` | derivative
 `feat` | feature
@@ -13,13 +14,15 @@ Variable name | Meaning
 `lyte` | electrolyte
 `eq` | equilibrium
 `eval` | evaluation
+`incent` | incentive
 `meas` | measured
 `mol` | molecule
 `neigh` | neighbourhood
 `neg` | negative
 `pos` | positive
 `pred` | predicted
+`samp` | sample
 `sol` | solvant
 `vol` | voltage
-
+`q` | capacity
 
