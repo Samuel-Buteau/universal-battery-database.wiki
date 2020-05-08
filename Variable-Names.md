@@ -9,12 +9,14 @@ Variable name | Meaning
 `coeff` | coefficient
 `dchg` | discharge
 `der` | derivative
+`dir` | direct
 `feat` | feature
 `lat` | latent
 `lyte` | electrolyte
 `eq` | equilibrium
 `eval` | evaluation
 `incent` | incentive
+`indir` | indirect
 `meas` | measured
 `mol` | molecule
 `neigh` | neighbourhood
