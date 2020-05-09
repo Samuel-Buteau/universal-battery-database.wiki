@@ -4,7 +4,7 @@ E.g. `dchg_cap` means "discharge capacity.
 
 Variable name | Meaning
 ------------- |-------------
-`add` | additive
+`addi` | additive
 `cap` | capacity
 `chg` | charge
 `coeff` | coefficient
