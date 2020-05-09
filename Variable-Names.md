@@ -6,15 +6,17 @@ Variable name | Meaning
 ------------- |-------------
 `add` | additive
 `cap` | capacity
+`chg` | charge
 `coeff` | coefficient
 `dchg` | discharge
 `der` | derivative
 `dir` | direct
+`eval` | evaluation
+`eq` | equilibrium
+`eval` | evaluation
 `feat` | feature
 `lat` | latent
 `lyte` | electrolyte
-`eq` | equilibrium
-`eval` | evaluation
 `incent` | incentive
 `indir` | indirect
 `meas` | measured
@@ -27,4 +29,4 @@ Variable name | Meaning
 `sol` | solvant
 `vol` | voltage
 `q` | capacity
-
+`res` | result
