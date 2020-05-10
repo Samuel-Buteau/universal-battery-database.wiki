@@ -29,6 +29,7 @@ Variable name | Meaning
 `pred` | predicted
 `samp` | sample
 `sol` | solvant
+`tmp` | temperature
 `vol` | voltage
 `q` | capacity
 `res` | result
