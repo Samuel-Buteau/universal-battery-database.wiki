@@ -27,7 +27,7 @@ Variable name | Meaning
 `neg` | negative
 `pos` | positive
 `pred` | predicted
-`samp` | sample
+`smp` | sample
 `sol` | solvant
 `tmp` | temperature
 `vol` | voltage
