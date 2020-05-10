@@ -8,6 +8,7 @@ Variable name | Meaning
 `cap` | capacity
 `chg` | charge
 `coeff` | coefficient
+`cyc` | cycle
 `dchg` | discharge
 `der` | derivative
 `dir` | direct
