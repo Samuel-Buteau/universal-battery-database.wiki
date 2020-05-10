@@ -16,6 +16,7 @@ Variable name | Meaning
 `eq` | equilibrium
 `eval` | evaluation
 `feat` | feature
+`grp` | group
 `lat` | latent
 `lyte` | electrolyte
 `incent` | incentive
