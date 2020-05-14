@@ -1,5 +1,4 @@
 ## Tutorials
-### [Creating and Activating Python Environments](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Creating-and-Activating-Python-Environments)
 ### [Using `Reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Reload.bat)
 ### [Processing Raw Data for Visualization with a Database](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Processing-Raw-Data-for-Visualization-with-a-Database)
 
@@ -12,3 +11,6 @@
 
 ### [Generalizing Criteria](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Generalization-Criteria)
 ### [The Universal Approximation Theorem](https://github.com/Samuel-Buteau/universal-battery-database/wiki/The-Universal-Approximation-Theorem)
+
+## Help
+### [Creating and Activating Python Environments](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Creating-and-Activating-Python-Environments)
