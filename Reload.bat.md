@@ -1,4 +1,4 @@
-This is a description of various useful commands contained in this script. In this script; `%1` is the name for the database; `%2` is the name of the owner (user from PostgreSQL); `%3` is the folder that contains the data files.
+This is a description of various useful commands contained in this script. The command line argument `%1` is the name for the database; `%2` is the name of the owner (user from PostgreSQL); `%3` is the folder that contains the data files.
 
 To destroy an existing database:
 ```cmd
