@@ -33,7 +33,3 @@ To process the file names in the virtual file system:
 python manage.py edit_database_filename_database --mode just_parse_database_files
 ```
 For file formats that follow the lab's chosen convention, the process will succeed and valid metadata will be extracted. For other problematic files, the process stops, and though some metadata will still be extracted, not all will be valid.
-
-```cmd
-python manage.py import_and_process_raw_neware --DEBUG
-```
