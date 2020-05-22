@@ -1,6 +1,10 @@
 ## Tutorials
-### [`Reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Reload.bat)
+### [Installing without a Database (Windows)](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Installing-without-a-Database-(Windows))
+### [Installing with a Database (Windows)](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Installing-with-a-Database-(Windows))
 ### [Processing Raw Data for Visualization with a Database](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Processing-Raw-Data-for-Visualization-with-a-Database)
+
+## Programs and Scripts
+### [`Reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Reload.bat)
 
 ## Code Documentation and Contributions
 ### [List of Variables](https://github.com/Samuel-Buteau/universal-battery-database/wiki/List-of-Variables)
