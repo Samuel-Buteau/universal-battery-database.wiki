@@ -1,4 +1,4 @@
-All the commands (starting with `>`) should be run in Command Prompt).
+All the commands (starting with `>`) should be run in Command Prompt.
 
 ### 1. [Create and activate a new Python environment](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Creating-and-activating-a-new-Python-environment.).
 
