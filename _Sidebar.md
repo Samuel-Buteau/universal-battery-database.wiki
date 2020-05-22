@@ -1,5 +1,5 @@
 ## Tutorials
-### [Using `Reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Reload.bat)
+### [`Reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Reload.bat)
 ### [Processing Raw Data for Visualization with a Database](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Processing-Raw-Data-for-Visualization-with-a-Database)
 
 ## Code Documentation and Contributions
