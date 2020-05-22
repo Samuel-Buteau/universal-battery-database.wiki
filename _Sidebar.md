@@ -4,6 +4,8 @@
 ### [Processing Raw Data for Visualization with a Database](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Processing-Raw-Data-for-Visualization-with-a-Database)
 
 ## Programs and Scripts
+### [`manage.py`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/manage.py)
+### [`ml_smoothing.py`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/ml_smoothing.py)
 ### [`reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/reload.bat)
 
 ## Code Documentation and Contributions
