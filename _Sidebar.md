@@ -4,7 +4,7 @@
 ### [Processing Raw Data for Visualization with a Database](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Processing-Raw-Data-for-Visualization-with-a-Database)
 
 ## Programs and Scripts
-### [`Reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/Reload.bat)
+### [`reload.bat`](https://github.com/Samuel-Buteau/universal-battery-database/wiki/reload.bat)
 
 ## Code Documentation and Contributions
 ### [List of Variables](https://github.com/Samuel-Buteau/universal-battery-database/wiki/List-of-Variables)
