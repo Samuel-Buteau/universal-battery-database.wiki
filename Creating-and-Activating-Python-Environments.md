@@ -2,30 +2,35 @@ This is a quick tutorial for installing and activating a Python virtual environm
 
 ## Creating a new virtual environment
 
-### For Windows, open Command Prompt and enter the following:
+### Windows:
+Enter the following in Command Prompt
 ```cmd
-> mkvirvualenv env
+>mkvirvualenv env
 ```
 
-### For a Unix-based system (Linux and macOS) open a Bash shell and enter the following:
+### Unix (Linux and macOS):
+Enter the following in a Bash environment (often via a Terminal emulator)
 ```bash
 $ python3 -m venv env
 ```
 
+### Use Anaconda (user-friendly, supports most platforms):
+Alternatively, you can [install Anaconda](https://docs.anaconda.com/anaconda/install/) on Windows and Unix systems and create a virtual environment using its graphical user interface.
+
 ## Activating a virtual environment
 
-## cmd (Windows):
+### Windows:
 ```cmd
-> workon env
+>workon env
 ```
 
 If you don't remember the name of your virtual environment, you can list existing environments:
 
 ```cmd
-> workon
+>workon
 ```
 
-## Bash (Unix):
+### Unix:
 ```bash
 $ source env/bin/activate
 ```
